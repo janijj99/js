@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>objects</title>
+</head>
+<body>
+    
+
+
+    <script>
+        const product = {
+            name : 'socks',
+            price : 20
+
+        };
+        console.log(product);
+        console.log(product.name);
+        console.log(product.price);
+        console.log(product['name']);
+        
+        // change name
+        product.name = 'pen';
+        console.log(product);
+
+        // add 
+        product.tex = 30;
+        product.rupya = 30;
+        console.log(product);
+
+        // delet
+        delete product.tex;
+        console.log(product);
+
+
+
+        // object  in object 
+
+        const product2 = {
+            name : 't-sirt',
+            rating : {
+                star : 4.5,
+                count : 20,
+            },
+
+            fun : function function1(){
+                console.log('function inside object');
+
+            }
+        }
+        console.log(product2.fun);
+        console.log(product2.rating.count);
+    </script>
+</body>
+</html>

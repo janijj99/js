@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        console.log('java script tutorial 1 : var , let , const ');
+
+        let a = 99;
+        var p = 12;
+        var p = 13;  //  biji var var vaparvathi  var p ni velue change thse 
+        p = 100;    //khali p ne velue apvathi pan p ni velue change thse 
+        a = 200;    // let na case ma pan khali a ne velue apvathi pan a ni velue change thse 
+        var b = 'jani';
+        let c = null;
+        let d = undefined;
+
+        {
+            var b = 'jani bhavin ';     // var me {} ke andar velue demnse nhi bhar vlue change ho jatii he 
+            console.log(b);
+        }
+        {
+            let a = 300;
+            console.log(a);           // let me {} me vlue denese sirf iske andar tak hi simit rheti he  value 
+        }
+
+        console.log(a);
+        console.log(b);
+        console.log(p);
+
+
+        {
+
+            var x = 10;
+            var x = 20;  // allowed
+            x = 30;      // allowed
+
+
+            let z = 10;
+            // let a = 20;  ❌ not allowed
+            z = 20;        // allowed
+
+        }
+
+
+
+
+
+        {
+            const g = 50; 
+             console.log(g);       //only { } ke andar ka {} hi vlue dega uske bhar error ajayega
+        }
+        console.log(g);
+
+
+
+        const u = 'rajesh';
+        u = 'suresh'; // throws an error bcz const cannot be change .
+         let u = 'rajesh'; // throws an error bcz const cannot be change .
+
+
+
+    </script>
+</body>
+
+</html>

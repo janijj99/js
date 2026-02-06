@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+
+
+<p id="demo"></p>
+
+<script>
+document.getElementById("demo").innerHTML = 100 - 100 + 10 * 4 / 2;
+</script>
+
+</body>
+</html>

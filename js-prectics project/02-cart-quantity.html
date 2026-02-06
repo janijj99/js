@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cart quantity</title>
+</head>
+
+<body>
+    <!-- main value -->
+
+    <button onclick="console.log (`cartquantity : ${cartquantity}`);">show quantity</button>
+
+
+
+
+
+<!-- add vlue -->
+
+
+
+    <button onclick="cartquantity = cartquantity + 1; 
+
+console.log (`cart quantity : ${cartquantity}`);
+
+"> add to cart </button>
+
+
+
+<!-- +2 vlue -->
+
+
+
+
+    <button onclick="cartquantity = cartquantity + 2; 
+
+console.log (`cart quantity : ${cartquantity}`);
+
+">+2</button>
+
+<!-- +3 vlue -->
+
+    <button onclick="cartquantity = cartquantity + 3; 
+
+console.log (`cart quantity : ${cartquantity}`);
+
+">+3</button>
+
+
+<!-- reset wlue -->
+
+    <button onclick="cartquantity = cartquantity * 0; 
+
+console.log ('cart was reset');
+
+"> reset cart </button>
+
+
+
+    <script>
+
+        let cartquantity = 0;
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    <p>what is your age?</p>
+    <input type="number" id="age" value="18" placeholder="Enter your age">
+    <button onclick="submitage()">submit</button>
+    <p style="align-items: center; text-align: center; border: 2px solid black; height: 2vh; width: 30vh; background-color: aqua;" id="demo"></p>
+
+
+
+
+
+    <script>
+        function submitage() {
+
+            let voteable;
+            let age = Number(document.getElementById("age").value);
+
+            if (isNaN(age)) {
+                voteable = "number dalo bhai text nhi";
+            } 
+            else {
+                voteable = (age < 18)
+                if (voteable) {
+                    document.getElementById("demo").innerHTML = "tame vote dai shko nhi ";
+
+                }
+                else  {
+                    document.getElementById("demo").innerHTML = "tame vote dai shko cho ";
+                }
+            }
+            }
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Driving Eligibility Checker</title>
+</head>
+<body>
+
+<h2>Check if you can drive 🚗</h2>
+
+<!-- Age input -->
+<p>Enter your age:</p>
+<input type="number" id="age" placeholder="Enter your age" />
+<br>
+<input type="text" id="country" placeholder="Enter your country" />
+<br>
+
+<!-- Button to check -->
+<button onclick="checkAge()">Check Now</button>
+
+<!-- Result shown here -->
+<p id="demo"></p>
+
+<script>
+function checkAge() {
+    let age = document.getElementById("age").value;
+    let country = document.getElementById("country").value;
+
+
+    if (age >=20 && country === "USA") {
+        Text = "tu usa ka he yar krle drive ja!.";
+    }
+else {
+    Text = "You are not old enough to drive.";
+}
+document.getElementById("demo").innerHTML = Text;
+}
+
+
+</script>
+
+</body>
+</html>

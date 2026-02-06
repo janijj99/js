@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Light Example</title>
+</head>
+<body>
+    <h1>Traffic Light Example</h1>
+    <input type="text" id="colorInput" placeholder="Enter color (red, yellow, green)">
+    <button onclick="changeColor()">Change Color</button>
+
+    <p id="signal"></p> 
+
+    <script>
+        function changeColor() {
+           
+            let color = document.getElementById("colorInput").value; 
+        let action;
+
+      
+        switch(color) {
+            case "red":
+                action = "Stop!";
+                break;
+            case "yellow":
+                action = "Get Ready!";
+                break;
+            case "green":
+                action = "Go!";
+                break;
+            default:
+                action = "Invalid color!";
+        }
+     
+        // HTML में दिखाना
+        document.getElementById("signal").innerHTML = "Color: " + color + " → " + action;
+      }
+    </script>
+</body>
+</html>
